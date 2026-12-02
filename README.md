@@ -26,9 +26,7 @@
 
 ### Агентские системы и оптимизация
 
-В [ecommerce-langgraph-migration](https://github.com/semenovjenya/ecommerce-langgraph-migration) представлены работа со state/reducers, восстановление из checkpoints, изоляция контекста и ограниченные исследовательские циклы. Есть запускаемый пример и отдельный [разбор оптимизации evidence](https://github.com/semenovjenya/ecommerce-langgraph-migration/blob/main/docs/OPTIMIZATION.md).
-
-На синтетических наборах компактное представление уменьшает JSON evidence на **76,02% и 67,37%** с точным восстановлением данных. Экономия стоимости LLM. С
+В [ecommerce-langgraph-migration](https://github.com/semenovjenya/ecommerce-langgraph-migration) представлены работа со state/reducers, восстановление из checkpoints.
 
 ### Инженерия данных
 
