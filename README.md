@@ -11,7 +11,7 @@
 | Проект | Что решает | Что можно оценить в коде |
 | --- | --- | --- |
 | [Wildberries Data Platform](https://github.com/semenovjenya/ETL-WB-portfolio) · private | Сбор данных маркетплейса, SQL-витрины и прогнозирование | Python ETL, Airflow DAG, PostgreSQL, upsert, контроль свежести, ML-прогнозы и pgvector |
-| [WB Niche Analysis Automation](https://github.com/semenovjenya/wb-niche-analysis-automation) · private | Автоматический сбор данных для анализа ниш и сравнения карточек Wildberries | Playwright, TypeScript/Node.js, Airflow DAG, PostgreSQL, сохранение исходных API-ответов и HTML-отчёты |
+| [WB Niche Analysis Automation](https://github.com/semenovjenya/wb-niche-analysis-automation) | Автоматический сбор данных для анализа ниш и сравнения карточек Wildberries | Playwright, TypeScript/Node.js, Airflow DAG, PostgreSQL, сохранение исходных API-ответов и HTML-отчёты |
 | [E-commerce AI Backend](https://github.com/semenovjenya/ecommerce-ai-backend) · private | Анализ продаж, рекламы, цен, финансов и запасов; подготовка решений | FastAPI, Redis/RQ, доменные агенты, финансовые расчёты, approval, idempotency и аудит |
 | [E-commerce LangGraph Migration](https://github.com/semenovjenya/ecommerce-langgraph-migration) · private | Выделение агентского runtime из backend и управление состоянием workflow | Пять subgraphs, типизированный state, checkpoints, HTTP tool adapters, ограничения исследовательских вызовов |
 | [AI-ECOM MCP](https://github.com/semenovjenya/ai-ecom-mcp) · private | Подключение исследовательских инструментов AI-KAM к Codex через MCP | Python-пакет запуска stdio-сервера, конфигурация подключения и проверка совместимости с backend |
